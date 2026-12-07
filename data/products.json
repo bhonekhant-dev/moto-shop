@@ -1,0 +1,1074 @@
+[
+  {
+    "id": "index-open-black",
+    "slug": "index-open-black",
+    "category": "helmets",
+    "brand": "INDEX",
+    "name": { "my": "INDEX Open Face ဦးထုပ် အမည်း", "en": "INDEX open-face helmet, matte black" },
+    "description": { "my": "နေ့စဉ်စီးဖို့ ပေါ့တဲ့ open face ဦးထုပ်ပါ။ Wave၊ Dream၊ Smash တွေနဲ့ သုံးကြပါတယ်။ မိုးရွာရင် မျက်မှန်သီးခြားတပ်ပါ။", "en": "A light open-face helmet for daily riding on Wave, Dream, and Smash bikes. Use separate glasses in the rain." },
+    "price": 32000,
+    "compareAt": null,
+    "stock": 14,
+    "featured": true,
+    "fitment": ["wave", "dream", "smash", "universal"],
+    "specs": [
+      { "label": { "my": "အမျိုးအစား", "en": "Type" }, "value": "Open face" },
+      { "label": { "my": "အရွယ်", "en": "Size" }, "value": "Free (57–60 cm)" },
+      { "label": { "my": "အရောင်", "en": "Color" }, "value": "Matte black" }
+    ],
+    "mark": "OPEN",
+    "icon": ""
+  },
+  {
+    "id": "index-open-white",
+    "slug": "index-open-white",
+    "category": "helmets",
+    "brand": "INDEX",
+    "name": { "my": "INDEX Open Face ဦးထုပ် အဖြူ", "en": "INDEX open-face helmet, white" },
+    "description": { "my": "အဖြူရောင် open face ဦးထုပ်ပါ။ နေ့လယ်ခရီးမှာ အပူနည်းနည်းပိုခံစားရတတ်ပါတယ်။ နေ့စဉ်စီးဖို့ သင့်တော်ပါတယ်။", "en": "White open-face helmet. It stays a little cooler in the afternoon and suits daily riding." },
+    "price": 34000,
+    "compareAt": null,
+    "stock": 9,
+    "featured": false,
+    "fitment": ["wave", "dream", "finn", "universal"],
+    "specs": [
+      { "label": { "my": "အမျိုးအစား", "en": "Type" }, "value": "Open face" },
+      { "label": { "my": "အရွယ်", "en": "Size" }, "value": "Free (57–60 cm)" },
+      { "label": { "my": "အရောင်", "en": "Color" }, "value": "White" }
+    ],
+    "mark": "OPEN",
+    "icon": ""
+  },
+  {
+    "id": "thh-open-grey",
+    "slug": "thh-open-grey",
+    "category": "helmets",
+    "brand": "THH",
+    "name": { "my": "THH Open Face ဦးထုပ် မီးခိုး", "en": "THH open-face helmet, grey" },
+    "description": { "my": "မီးခိုးရောင် open face ပါ။ ချွေးစုပ်အတွင်းခံ ဖြုတ်လျှော်လို့ရပါတယ်။ မြို့တွင်းနေ့စဉ်စီးဖို့ ရည်ရွယ်ထားပါတယ်။", "en": "Grey open-face helmet with a removable liner. Meant for everyday city riding." },
+    "price": 46000,
+    "compareAt": null,
+    "stock": 7,
+    "featured": false,
+    "fitment": ["universal"],
+    "specs": [
+      { "label": { "my": "အမျိုးအစား", "en": "Type" }, "value": "Open face" },
+      { "label": { "my": "အရွယ်", "en": "Size" }, "value": "M / L" },
+      { "label": { "my": "အတွင်းခံ", "en": "Liner" }, "value": "Removable" }
+    ],
+    "mark": "THH",
+    "icon": ""
+  },
+  {
+    "id": "real-full-black",
+    "slug": "real-full-black",
+    "category": "helmets",
+    "brand": "Real",
+    "name": { "my": "Real Full Face ဦးထုပ် အမည်း", "en": "Real full-face helmet, black" },
+    "description": { "my": "မြို့ပြင်ခရီးနဲ့ ညစီးဖို့ full face ဦးထုပ်ပါ။ မျက်နှာကာ visor ပါပြီး ဖုန်နဲ့ လေကို ပိုကာနိုင်ပါတယ်။", "en": "Full-face helmet for longer rides and night trips. The visor blocks more dust and wind." },
+    "price": 72000,
+    "compareAt": null,
+    "stock": 6,
+    "featured": true,
+    "fitment": ["exciter", "fz", "click", "universal"],
+    "specs": [
+      { "label": { "my": "အမျိုးအစား", "en": "Type" }, "value": "Full face" },
+      { "label": { "my": "အရွယ်", "en": "Size" }, "value": "L (59–60 cm)" },
+      { "label": { "my": "Visor", "en": "Visor" }, "value": "Clear" }
+    ],
+    "mark": "FULL",
+    "icon": ""
+  },
+  {
+    "id": "real-full-red",
+    "slug": "real-full-red",
+    "category": "helmets",
+    "brand": "Real",
+    "name": { "my": "Real Full Face ဦးထုပ် အနီပန်း", "en": "Real full-face helmet, red graphic" },
+    "description": { "my": "အနီပန်းပုံ full face ပါ။ ပုံမှန် full face လို visor ပါပြီး ခရီးရှည်အတွက် ရည်ရွယ်ထားပါတယ်။", "en": "Full-face helmet with a red graphic and a clear visor, aimed at longer rides." },
+    "price": 89000,
+    "compareAt": 98000,
+    "stock": 4,
+    "featured": false,
+    "fitment": ["exciter", "fz", "universal"],
+    "specs": [
+      { "label": { "my": "အမျိုးအစား", "en": "Type" }, "value": "Full face" },
+      { "label": { "my": "အရွယ်", "en": "Size" }, "value": "L (59–60 cm)" },
+      { "label": { "my": "ပုံ", "en": "Graphic" }, "value": "Red" }
+    ],
+    "mark": "FULL",
+    "icon": ""
+  },
+  {
+    "id": "space-crown-full",
+    "slug": "space-crown-full",
+    "category": "helmets",
+    "brand": "Space Crown",
+    "name": { "my": "Space Crown Full Face ဦးထုပ်", "en": "Space Crown full-face helmet" },
+    "description": { "my": "ဈေးအလယ်အလတ် full face ပါ။ မြို့တွင်းနဲ့ မြို့ပြင် နှစ်မျိုးလုံး စီးသူတွေ ယူကြပါတယ်။", "en": "A mid-price full-face helmet used for both city riding and trips out of town." },
+    "price": 68000,
+    "compareAt": null,
+    "stock": 5,
+    "featured": false,
+    "fitment": ["universal"],
+    "specs": [
+      { "label": { "my": "အမျိုးအစား", "en": "Type" }, "value": "Full face" },
+      { "label": { "my": "အရွယ်", "en": "Size" }, "value": "M / L" },
+      { "label": { "my": "အရောင်", "en": "Color" }, "value": "Gloss black" }
+    ],
+    "mark": "FULL",
+    "icon": ""
+  },
+  {
+    "id": "avex-sport-blue",
+    "slug": "avex-sport-blue",
+    "category": "helmets",
+    "brand": "Avex",
+    "name": { "my": "Avex Sport ဦးထုပ် အပြာ", "en": "Avex sport helmet, blue" },
+    "description": { "my": "Exciter၊ FZ လို ဆိုင်ကယ်တွေအတွက် sport ပုံစံ full face ပါ။ လေဝင်ပေါက် ပါပါတယ်။", "en": "Sport-style full-face helmet for bikes such as the Exciter and FZ. It has vents." },
+    "price": 125000,
+    "compareAt": null,
+    "stock": 3,
+    "featured": true,
+    "fitment": ["exciter", "fz"],
+    "specs": [
+      { "label": { "my": "အမျိုးအစား", "en": "Type" }, "value": "Sport full face" },
+      { "label": { "my": "အရွယ်", "en": "Size" }, "value": "L" },
+      { "label": { "my": "အရောင်", "en": "Color" }, "value": "Blue" }
+    ],
+    "mark": "SPORT",
+    "icon": ""
+  },
+  {
+    "id": "avex-modular",
+    "slug": "avex-modular",
+    "category": "helmets",
+    "brand": "Avex",
+    "name": { "my": "Avex Flip-up ဦးထုပ်", "en": "Avex flip-up helmet" },
+    "description": { "my": "မေးစေ့ပိုင်းကို ပင့်လို့ရတဲ့ flip-up ဦးထုပ်ပါ။ အခုအချိန် လက်ကျန်မရှိသေးပါ။ မှာချင်ရင် ဖုန်းဆက်မေးပါ။", "en": "Flip-up helmet with a chin bar that lifts. It is out of stock right now. Call the shop to ask about the next batch." },
+    "price": 158000,
+    "compareAt": null,
+    "stock": 0,
+    "featured": false,
+    "fitment": ["universal"],
+    "specs": [
+      { "label": { "my": "အမျိုးအစား", "en": "Type" }, "value": "Flip-up" },
+      { "label": { "my": "အရွယ်", "en": "Size" }, "value": "L" },
+      { "label": { "my": "လက်ကျန်", "en": "Stock" }, "value": "0" }
+    ],
+    "mark": "FLIP",
+    "icon": ""
+  },
+  {
+    "id": "shell-ax3",
+    "slug": "shell-ax3",
+    "category": "oil",
+    "brand": "Shell",
+    "name": { "my": "Shell Advance AX3 အင်ဂျင်ဆီ ၀.၈ လီတာ", "en": "Shell Advance AX3 0.8L" },
+    "description": { "my": "နေ့စဉ်စီးတဲ့ 4-stroke ဆိုင်ကယ်အတွက် ဈေးသက်သာတဲ့ အင်ဂျင်ဆီပါ။ Wave၊ Dream၊ Smash တွေမှာ သုံးကြပါတယ်။", "en": "Lower-priced 4-stroke oil for daily bikes such as Wave, Dream, and Smash." },
+    "price": 7800,
+    "compareAt": null,
+    "stock": 30,
+    "featured": false,
+    "fitment": ["wave", "dream", "smash", "finn"],
+    "specs": [
+      { "label": { "my": "ပမာဏ", "en": "Size" }, "value": "0.8 L" },
+      { "label": { "my": "အမျိုးအစား", "en": "Type" }, "value": "4-stroke mineral" }
+    ],
+    "mark": "0.8L",
+    "icon": ""
+  },
+  {
+    "id": "shell-ax5",
+    "slug": "shell-ax5",
+    "category": "oil",
+    "brand": "Shell",
+    "name": { "my": "Shell Advance AX5 အင်ဂျင်ဆီ ၀.၈ လီတာ", "en": "Shell Advance AX5 0.8L" },
+    "description": { "my": "AX3 ထက် တစ်ဆင့်မြင့် semi-synthetic ဆီပါ။ ဆီလဲချိန် ၁,၅၀၀–၂,၀၀၀ ကီလိုမီတာဝန်းကျင်မှာ လဲလေ့ရှိပါတယ်။", "en": "Semi-synthetic oil, a step up from AX3. Riders often change it around 1,500–2,000 km." },
+    "price": 9800,
+    "compareAt": null,
+    "stock": 26,
+    "featured": false,
+    "fitment": ["wave", "dream", "click", "scoopy", "finn", "smash"],
+    "specs": [
+      { "label": { "my": "ပမာဏ", "en": "Size" }, "value": "0.8 L" },
+      { "label": { "my": "အမျိုးအစား", "en": "Type" }, "value": "Semi-synthetic" }
+    ],
+    "mark": "AX5",
+    "icon": ""
+  },
+  {
+    "id": "shell-ax7",
+    "slug": "shell-ax7",
+    "category": "oil",
+    "brand": "Shell",
+    "name": { "my": "Shell Advance AX7 အင်ဂျင်ဆီ ၁ လီတာ", "en": "Shell Advance AX7 1L" },
+    "description": { "my": "10W-40 semi-synthetic ဆီ တစ်လီတာပါ။ Click၊ Scoopy၊ Exciter တွေမှာ အသုံးများပါတယ်။", "en": "1 litre of 10W-40 semi-synthetic oil. Common on Click, Scoopy, and Exciter." },
+    "price": 15500,
+    "compareAt": null,
+    "stock": 22,
+    "featured": true,
+    "fitment": ["click", "scoopy", "exciter", "fz", "universal"],
+    "specs": [
+      { "label": { "my": "ပမာဏ", "en": "Size" }, "value": "1 L" },
+      { "label": { "my": "အပျစ်", "en": "Viscosity" }, "value": "10W-40" }
+    ],
+    "mark": "10W-40",
+    "icon": ""
+  },
+  {
+    "id": "castrol-power1",
+    "slug": "castrol-power1",
+    "category": "oil",
+    "brand": "Castrol",
+    "name": { "my": "Castrol Power1 4T ၁ လီတာ", "en": "Castrol Power1 4T 1L" },
+    "description": { "my": "10W-40 4-stroke ဆီပါ။ စက်သံတည်ငြိမ်ချင်သူတွေ ရွေးလေ့ရှိပါတယ်။ ဆီလဲချိန်ကို စက်ညွှန်တဲ့အတိုင်း လိုက်နာပါ။", "en": "10W-40 4-stroke oil. Follow the bike's own oil-change interval." },
+    "price": 18500,
+    "compareAt": null,
+    "stock": 16,
+    "featured": false,
+    "fitment": ["universal"],
+    "specs": [
+      { "label": { "my": "ပမာဏ", "en": "Size" }, "value": "1 L" },
+      { "label": { "my": "အပျစ်", "en": "Viscosity" }, "value": "10W-40" }
+    ],
+    "mark": "10W-40",
+    "icon": ""
+  },
+  {
+    "id": "honda-oil",
+    "slug": "honda-oil",
+    "category": "oil",
+    "brand": "Honda",
+    "name": { "my": "Honda 4-stroke အင်ဂျင်ဆီ ၀.၈ လီတာ", "en": "Honda 4-stroke oil 0.8L" },
+    "description": { "my": "Honda Wave၊ Dream၊ Click တွေအတွက် 10W-30 ဆီပါ။ စက်တစ်ခါလဲဖို့ ၀.၈ လီတာဘူးက လုံလောက်တတ်ပါတယ်။", "en": "10W-30 oil for Honda Wave, Dream, and Click. One 0.8L bottle often covers a single change." },
+    "price": 11000,
+    "compareAt": null,
+    "stock": 18,
+    "featured": true,
+    "fitment": ["wave", "dream", "click", "scoopy"],
+    "specs": [
+      { "label": { "my": "ပမာဏ", "en": "Size" }, "value": "0.8 L" },
+      { "label": { "my": "အပျစ်", "en": "Viscosity" }, "value": "10W-30" }
+    ],
+    "mark": "10W-30",
+    "icon": ""
+  },
+  {
+    "id": "yamalube",
+    "slug": "yamalube",
+    "category": "oil",
+    "brand": "Yamalube",
+    "name": { "my": "Yamalube အင်ဂျင်ဆီ ၁ လီတာ", "en": "Yamalube 10W-40 1L" },
+    "description": { "my": "Yamaha Finn၊ Exciter၊ FZ တွေအတွက် 10W-40 ဆီပါ။ Yamaha ဆိုင်ကယ်စီးသူတွေ ပုံမှန်ယူတဲ့ အမျိုးအစားပါ။", "en": "10W-40 oil for Yamaha Finn, Exciter, and FZ. A usual pick for Yamaha riders." },
+    "price": 14500,
+    "compareAt": null,
+    "stock": 15,
+    "featured": false,
+    "fitment": ["finn", "exciter", "fz"],
+    "specs": [
+      { "label": { "my": "ပမာဏ", "en": "Size" }, "value": "1 L" },
+      { "label": { "my": "အပျစ်", "en": "Viscosity" }, "value": "10W-40" }
+    ],
+    "mark": "10W-40",
+    "icon": ""
+  },
+  {
+    "id": "motul-7100",
+    "slug": "motul-7100",
+    "category": "oil",
+    "brand": "Motul",
+    "name": { "my": "Motul 7100 အင်ဂျင်ဆီ ၁ လီတာ", "en": "Motul 7100 10W-40 1L" },
+    "description": { "my": "Fully synthetic 10W-40 ဆီပါ။ Exciter၊ FZ လို စက်တွေအတွက် ရည်ရွယ်ပါတယ်။ လက်ကျန်နည်းနေပါပြီ။", "en": "Fully synthetic 10W-40, aimed at bikes such as the Exciter and FZ. Only a few bottles are left." },
+    "price": 32000,
+    "compareAt": null,
+    "stock": 2,
+    "featured": true,
+    "fitment": ["exciter", "fz"],
+    "specs": [
+      { "label": { "my": "ပမာဏ", "en": "Size" }, "value": "1 L" },
+      { "label": { "my": "အမျိုးအစား", "en": "Type" }, "value": "Fully synthetic 10W-40" }
+    ],
+    "mark": "7100",
+    "icon": ""
+  },
+  {
+    "id": "gear-oil",
+    "slug": "gear-oil",
+    "category": "oil",
+    "brand": "Shell",
+    "name": { "my": "ဂီယာဆီ ၁၂၀ မီလီလီတာ", "en": "Gear oil 120ml" },
+    "description": { "my": "ချိန်းဆိုင်ကယ်တွေအတွက် ဂီယာဆီပါ။ အင်ဂျင်ဆီလဲတဲ့အခါ ဂီယာဆီပါ တစ်ခါတည်းလဲလေ့ရှိပါတယ်။", "en": "Gear oil for chain-drive bikes. Riders often change it together with the engine oil." },
+    "price": 3500,
+    "compareAt": null,
+    "stock": 40,
+    "featured": false,
+    "fitment": ["wave", "dream", "exciter", "finn", "fz", "smash"],
+    "specs": [
+      { "label": { "my": "ပမာဏ", "en": "Size" }, "value": "120 ml" },
+      { "label": { "my": "သုံးပုံ", "en": "Use" }, "value": "Gearbox" }
+    ],
+    "mark": "120ml",
+    "icon": ""
+  },
+  {
+    "id": "irc-front-17",
+    "slug": "irc-front-17",
+    "category": "tires",
+    "brand": "IRC",
+    "name": { "my": "IRC ရှေ့တာယာ 70/90-17", "en": "IRC front tire 70/90-17" },
+    "description": { "my": "Wave၊ Dream၊ Smash ရှေ့ဘီးအတွက် 70/90-17 တာယာပါ။ ပြွန်နဲ့တွဲသုံးရတဲ့ အမျိုးအစားပါ။ ပြွန်ကို သီးခြားပြောပါ။", "en": "70/90-17 front tire for Wave, Dream, and Smash. It uses a tube. Ask if you need the tube as well." },
+    "price": 34000,
+    "compareAt": null,
+    "stock": 8,
+    "featured": false,
+    "fitment": ["wave", "dream", "smash"],
+    "specs": [
+      { "label": { "my": "အရွယ်", "en": "Size" }, "value": "70/90-17" },
+      { "label": { "my": "နေရာ", "en": "Position" }, "value": "Front" },
+      { "label": { "my": "အမျိုးအစား", "en": "Type" }, "value": "Tube type" }
+    ],
+    "mark": "70/90-17",
+    "icon": ""
+  },
+  {
+    "id": "irc-rear-17",
+    "slug": "irc-rear-17",
+    "category": "tires",
+    "brand": "IRC",
+    "name": { "my": "IRC နောက်တာယာ 80/90-17", "en": "IRC rear tire 80/90-17" },
+    "description": { "my": "Wave၊ Dream၊ Smash နောက်ဘီးအတွက် 80/90-17 တာယာပါ။ ရှေ့တာယာနဲ့ တစ်စုံတည်းလဲလေ့ရှိပါတယ်။", "en": "80/90-17 rear tire for Wave, Dream, and Smash. Often changed together with the front tire." },
+    "price": 45000,
+    "compareAt": null,
+    "stock": 8,
+    "featured": true,
+    "fitment": ["wave", "dream", "smash"],
+    "specs": [
+      { "label": { "my": "အရွယ်", "en": "Size" }, "value": "80/90-17" },
+      { "label": { "my": "နေရာ", "en": "Position" }, "value": "Rear" },
+      { "label": { "my": "အမျိုးအစား", "en": "Type" }, "value": "Tube type" }
+    ],
+    "mark": "80/90-17",
+    "icon": ""
+  },
+  {
+    "id": "duro-front-17",
+    "slug": "duro-front-17",
+    "category": "tires",
+    "brand": "Duro",
+    "name": { "my": "Duro ရှေ့တာယာ 2.75-17", "en": "Duro front tire 2.75-17" },
+    "description": { "my": "ဈေးသက်သာတဲ့ ရှေ့တာယာပါ။ Finn နဲ့ Wave အဟောင်းတွေမှာ တပ်လို့ရပါတယ်။ လမ်းအခြေအနေကြမ်းရင် IRC ကို စဉ်းစားပါ။", "en": "A lower-priced front tire that fits older Wave bikes and the Finn. Consider IRC if the roads are rough." },
+    "price": 28000,
+    "compareAt": null,
+    "stock": 6,
+    "featured": false,
+    "fitment": ["wave", "finn", "smash"],
+    "specs": [
+      { "label": { "my": "အရွယ်", "en": "Size" }, "value": "2.75-17" },
+      { "label": { "my": "နေရာ", "en": "Position" }, "value": "Front" }
+    ],
+    "mark": "2.75-17",
+    "icon": ""
+  },
+  {
+    "id": "camel-80-14",
+    "slug": "camel-80-14",
+    "category": "tires",
+    "brand": "Camel",
+    "name": { "my": "Camel တာယာ 80/90-14", "en": "Camel tire 80/90-14" },
+    "description": { "my": "Click၊ Scoopy လို စကူတာ ၁၄ လက်မဘီးအတွက် တာယာပါ။ ရှေ့နဲ့ နောက် ခွဲမှာရအောင် ဘီးနေရာကို မှတ်ချက်မှာ ရေးပါ။", "en": "14-inch scooter tire for Click and Scoopy. Write front or rear in the order note." },
+    "price": 36000,
+    "compareAt": null,
+    "stock": 7,
+    "featured": false,
+    "fitment": ["click", "scoopy"],
+    "specs": [
+      { "label": { "my": "အရွယ်", "en": "Size" }, "value": "80/90-14" },
+      { "label": { "my": "ဘီး", "en": "Wheel" }, "value": "14 inch" }
+    ],
+    "mark": "80/90-14",
+    "icon": ""
+  },
+  {
+    "id": "camel-90-14",
+    "slug": "camel-90-14",
+    "category": "tires",
+    "brand": "Camel",
+    "name": { "my": "Camel နောက်တာယာ 90/90-14", "en": "Camel rear tire 90/90-14" },
+    "description": { "my": "စကူတာနောက်ဘီးအတွက် ပိုကျယ်တဲ့ 90/90-14 တာယာပါ။ Click နောက်ဘီးမှာ အသုံးများပါတယ်။", "en": "A wider 90/90-14 rear tire for scooters. Common on the Click rear wheel." },
+    "price": 42000,
+    "compareAt": null,
+    "stock": 6,
+    "featured": false,
+    "fitment": ["click", "scoopy"],
+    "specs": [
+      { "label": { "my": "အရွယ်", "en": "Size" }, "value": "90/90-14" },
+      { "label": { "my": "နေရာ", "en": "Position" }, "value": "Rear" }
+    ],
+    "mark": "90/90-14",
+    "icon": ""
+  },
+  {
+    "id": "irc-tubeless-14",
+    "slug": "irc-tubeless-14",
+    "category": "tires",
+    "brand": "IRC",
+    "name": { "my": "IRC Tubeless တာယာ 100/90-14", "en": "IRC tubeless tire 100/90-14" },
+    "description": { "my": "ပြွန်မလိုတဲ့ 100/90-14 တာယာပါ။ Tubeless ဘီးနဲ့ Click အသစ်ပိုင်းတွေမှာ စစ်ပြီးမှ တပ်ပါ။", "en": "Tubeless 100/90-14 tire. Confirm the wheel is tubeless, especially on newer Click models." },
+    "price": 58000,
+    "compareAt": null,
+    "stock": 4,
+    "featured": false,
+    "fitment": ["click"],
+    "specs": [
+      { "label": { "my": "အရွယ်", "en": "Size" }, "value": "100/90-14" },
+      { "label": { "my": "အမျိုးအစား", "en": "Type" }, "value": "Tubeless" }
+    ],
+    "mark": "100/90-14",
+    "icon": ""
+  },
+  {
+    "id": "maxxis-120",
+    "slug": "maxxis-120",
+    "category": "tires",
+    "brand": "Maxxis",
+    "name": { "my": "Maxxis နောက်တာယာ 120/70-17", "en": "Maxxis rear tire 120/70-17" },
+    "description": { "my": "Exciter နဲ့ FZ နောက်ဘီးအတွက် 120/70-17 တာယာပါ။ လက်ကျန် ၃ လုံးပဲ ကျန်ပါတယ်။", "en": "120/70-17 rear tire for the Exciter and FZ. Three are left." },
+    "price": 98000,
+    "compareAt": null,
+    "stock": 3,
+    "featured": true,
+    "fitment": ["exciter", "fz"],
+    "specs": [
+      { "label": { "my": "အရွယ်", "en": "Size" }, "value": "120/70-17" },
+      { "label": { "my": "နေရာ", "en": "Position" }, "value": "Rear" }
+    ],
+    "mark": "120/70-17",
+    "icon": ""
+  },
+  {
+    "id": "did-428",
+    "slug": "did-428",
+    "category": "chains",
+    "brand": "DID",
+    "name": { "my": "DID ချိန်း 428H ၁၀၈ ကွင်း", "en": "DID chain 428H, 108 links" },
+    "description": { "my": "428H ချိန်း ၁၀၈ ကွင်းပါ။ Wave နဲ့ Dream အများစုမှာ ကိုက်ပါတယ်။ တပ်တဲ့အခါ အရှည်ကို ဖြတ်ညှိရနိုင်ပါတယ်။", "en": "428H chain, 108 links. It fits most Wave and Dream bikes. The length can be cut to suit." },
+    "price": 29000,
+    "compareAt": null,
+    "stock": 11,
+    "featured": true,
+    "fitment": ["wave", "dream"],
+    "specs": [
+      { "label": { "my": "အမျိုးအစား", "en": "Type" }, "value": "428H" },
+      { "label": { "my": "ကွင်း", "en": "Links" }, "value": "108" }
+    ],
+    "mark": "428H",
+    "icon": ""
+  },
+  {
+    "id": "rk-428",
+    "slug": "rk-428",
+    "category": "chains",
+    "brand": "RK",
+    "name": { "my": "RK ချိန်း 428 ၁၀၈ ကွင်း", "en": "RK chain 428, 108 links" },
+    "description": { "my": "428 ချိန်း ၁၀၈ ကွင်းပါ။ DID ထက် ဈေးနည်းပြီး နေ့စဉ်စီးဖို့ လုံလောက်ပါတယ်။", "en": "428 chain, 108 links. It costs less than the DID and is enough for daily riding." },
+    "price": 24000,
+    "compareAt": null,
+    "stock": 9,
+    "featured": false,
+    "fitment": ["wave", "dream", "finn"],
+    "specs": [
+      { "label": { "my": "အမျိုးအစား", "en": "Type" }, "value": "428" },
+      { "label": { "my": "ကွင်း", "en": "Links" }, "value": "108" }
+    ],
+    "mark": "428",
+    "icon": ""
+  },
+  {
+    "id": "choho-428",
+    "slug": "choho-428",
+    "category": "chains",
+    "brand": "Choho",
+    "name": { "my": "Choho ချိန်း 428 ၁၀၄ ကွင်း", "en": "Choho chain 428, 104 links" },
+    "description": { "my": "ဈေးသက်သာတဲ့ 428 ချိန်းပါ။ ကွင်း ၁၀၄ ပါလို့ Smash နဲ့ Wave အတိုပိုင်းတွေမှာ စစ်ပါ။", "en": "A lower-priced 428 chain with 104 links. Check the length on Smash and shorter Wave models." },
+    "price": 16500,
+    "compareAt": null,
+    "stock": 12,
+    "featured": false,
+    "fitment": ["wave", "smash"],
+    "specs": [
+      { "label": { "my": "အမျိုးအစား", "en": "Type" }, "value": "428" },
+      { "label": { "my": "ကွင်း", "en": "Links" }, "value": "104" }
+    ],
+    "mark": "104L",
+    "icon": ""
+  },
+  {
+    "id": "sprocket-wave",
+    "slug": "sprocket-wave",
+    "category": "chains",
+    "brand": "Local",
+    "name": { "my": "Wave စပရက်ကတ် အစုံ 14/36", "en": "Wave sprocket set 14/36" },
+    "description": { "my": "Honda Wave အတွက် ရှေ့ ၁၄ သွား၊ နောက် ၃၆ သွား စပရက်ကတ်အစုံပါ။ ချိန်းလဲတဲ့အခါ တစ်ခါတည်းလဲလေ့ရှိပါတယ်။", "en": "Front 14-tooth and rear 36-tooth sprockets for the Honda Wave. Often replaced with the chain." },
+    "price": 18000,
+    "compareAt": null,
+    "stock": 10,
+    "featured": false,
+    "fitment": ["wave"],
+    "specs": [
+      { "label": { "my": "ရှေ့", "en": "Front" }, "value": "14T" },
+      { "label": { "my": "နောက်", "en": "Rear" }, "value": "36T" }
+    ],
+    "mark": "14/36",
+    "icon": ""
+  },
+  {
+    "id": "sprocket-exciter",
+    "slug": "sprocket-exciter",
+    "category": "chains",
+    "brand": "Local",
+    "name": { "my": "Exciter စပရက်ကတ် အစုံ 15/42", "en": "Exciter sprocket set 15/42" },
+    "description": { "my": "Yamaha Exciter အတွက် ရှေ့ ၁၅၊ နောက် ၄၂ သွားအစုံပါ။ နှစ်အလိုက် သွားရေမတူနိုင်လို့ မော်ဒယ်နှစ်ကို မှတ်ချက်မှာ ရေးပါ။", "en": "15/42 sprocket set for the Yamaha Exciter. Tooth counts can vary by year, so put the model year in the note." },
+    "price": 27000,
+    "compareAt": null,
+    "stock": 5,
+    "featured": false,
+    "fitment": ["exciter"],
+    "specs": [
+      { "label": { "my": "ရှေ့", "en": "Front" }, "value": "15T" },
+      { "label": { "my": "နောက်", "en": "Rear" }, "value": "42T" }
+    ],
+    "mark": "15/42",
+    "icon": ""
+  },
+  {
+    "id": "chain-lube",
+    "slug": "chain-lube",
+    "category": "chains",
+    "brand": "Motul",
+    "name": { "my": "ချိန်းဆီ ၁၂၀ မီလီလီတာ", "en": "Chain lube 120ml" },
+    "description": { "my": "ချိန်းသန့်ပြီးမှ ဖြန်းတဲ့ ချိန်းဆီပါ။ မိုးရာသီမှာ တစ်ပတ်တစ်ခါလောက် ပြန်ဖြန်းပါ။", "en": "Spray for a clean chain. In the rainy season, riders often reapply it about once a week." },
+    "price": 6500,
+    "compareAt": null,
+    "stock": 20,
+    "featured": false,
+    "fitment": ["wave", "dream", "exciter", "finn", "fz", "smash"],
+    "specs": [
+      { "label": { "my": "ပမာဏ", "en": "Size" }, "value": "120 ml" },
+      { "label": { "my": "သုံးပုံ", "en": "Use" }, "value": "Chain spray" }
+    ],
+    "mark": "LUBE",
+    "icon": ""
+  },
+  {
+    "id": "chain-lock",
+    "slug": "chain-lock",
+    "category": "chains",
+    "brand": "DID",
+    "name": { "my": "428 ချိန်းသော့", "en": "428 chain master link" },
+    "description": { "my": "428 ချိန်းအတွက် master link ပါ။ ချိန်းဖြတ်ပြီး ပြန်ဆက်တဲ့အခါ သုံးပါတယ်။", "en": "Master link for a 428 chain, used when the chain is cut and joined again." },
+    "price": 3000,
+    "compareAt": null,
+    "stock": 25,
+    "featured": false,
+    "fitment": ["wave", "dream", "finn", "smash"],
+    "specs": [
+      { "label": { "my": "အမျိုးအစား", "en": "Type" }, "value": "428 master link" }
+    ],
+    "mark": "428",
+    "icon": ""
+  },
+  {
+    "id": "yuasa-ytx5",
+    "slug": "yuasa-ytx5",
+    "category": "batteries",
+    "brand": "Yuasa",
+    "name": { "my": "Yuasa ဘက်ထရီ YTX5L-BS", "en": "Yuasa battery YTX5L-BS" },
+    "description": { "my": "Wave နဲ့ Dream အများစုအတွက် 12V ဘက်ထရီပါ။ အက်ဆစ်ထည့်ပြီးသား အမျိုးအစားမဟုတ်လို့ တပ်တဲ့အခါ ညွှန်ကြားချက်အတိုင်း ဖြည့်ပါ။", "en": "12V battery for most Wave and Dream bikes. Fill it by the label instructions when it is installed." },
+    "price": 48000,
+    "compareAt": null,
+    "stock": 8,
+    "featured": true,
+    "fitment": ["wave", "dream"],
+    "specs": [
+      { "label": { "my": "မော်ဒယ်", "en": "Model" }, "value": "YTX5L-BS" },
+      { "label": { "my": "ဗို့", "en": "Voltage" }, "value": "12V" }
+    ],
+    "mark": "YTX5L",
+    "icon": ""
+  },
+  {
+    "id": "yuasa-ytx7",
+    "slug": "yuasa-ytx7",
+    "category": "batteries",
+    "brand": "Yuasa",
+    "name": { "my": "Yuasa ဘက်ထရီ YTX7A-BS", "en": "Yuasa battery YTX7A-BS" },
+    "description": { "my": "Click နဲ့ Scoopy အတွက် ပိုကြီးတဲ့ 12V ဘက်ထရီပါ။ ဘက်ထရီအဟောင်းအရွယ်အစားနဲ့ တိုက်ကြည့်ပါ။", "en": "A larger 12V battery for Click and Scoopy. Compare it with the size of the old battery." },
+    "price": 62000,
+    "compareAt": null,
+    "stock": 6,
+    "featured": false,
+    "fitment": ["click", "scoopy"],
+    "specs": [
+      { "label": { "my": "မော်ဒယ်", "en": "Model" }, "value": "YTX7A-BS" },
+      { "label": { "my": "ဗို့", "en": "Voltage" }, "value": "12V" }
+    ],
+    "mark": "YTX7A",
+    "icon": ""
+  },
+  {
+    "id": "yuasa-ytx9",
+    "slug": "yuasa-ytx9",
+    "category": "batteries",
+    "brand": "Yuasa",
+    "name": { "my": "Yuasa ဘက်ထရီ YTX9-BS", "en": "Yuasa battery YTX9-BS" },
+    "description": { "my": "Exciter နဲ့ FZ အတွက် YTX9 ဘက်ထရီပါ။ စက်နှိုးအားနည်းနေရင် ဘက်ထရီကုန်တာလား၊ ဒိုင်နမိုလား စစ်ပါ။", "en": "YTX9 battery for the Exciter and FZ. If starting is weak, check whether the battery or the charging system is at fault." },
+    "price": 78000,
+    "compareAt": null,
+    "stock": 4,
+    "featured": false,
+    "fitment": ["exciter", "fz"],
+    "specs": [
+      { "label": { "my": "မော်ဒယ်", "en": "Model" }, "value": "YTX9-BS" },
+      { "label": { "my": "ဗို့", "en": "Voltage" }, "value": "12V" }
+    ],
+    "mark": "YTX9",
+    "icon": ""
+  },
+  {
+    "id": "gs-gtz5",
+    "slug": "gs-gtz5",
+    "category": "batteries",
+    "brand": "GS",
+    "name": { "my": "GS ဘက်ထရီ GTZ5S", "en": "GS battery GTZ5S" },
+    "description": { "my": "Wave အရွယ် 12V ဘက်ထရီပါ။ Yuasa ထက် ဈေးနည်းတဲ့ ရွေးချယ်စရာတစ်ခုပါ။", "en": "A 12V battery in the Wave size. A lower-priced alternative to the Yuasa." },
+    "price": 36000,
+    "compareAt": null,
+    "stock": 9,
+    "featured": false,
+    "fitment": ["wave", "dream", "smash"],
+    "specs": [
+      { "label": { "my": "မော်ဒယ်", "en": "Model" }, "value": "GTZ5S" },
+      { "label": { "my": "ဗို့", "en": "Voltage" }, "value": "12V 5Ah" }
+    ],
+    "mark": "GTZ5S",
+    "icon": ""
+  },
+  {
+    "id": "fb-5ah",
+    "slug": "fb-5ah",
+    "category": "batteries",
+    "brand": "FB",
+    "name": { "my": "FB ဘက်ထရီ 12V 5Ah", "en": "FB battery 12V 5Ah" },
+    "description": { "my": "နေ့စဉ်စီးဖို့ 12V 5Ah ဘက်ထရီပါ။ အိုးအရွယ်အစားကို ဘက်ထရီအဟောင်းနဲ့ တိုင်းကြည့်ပါ။", "en": "A 12V 5Ah battery for daily bikes. Measure it against the old battery case." },
+    "price": 29000,
+    "compareAt": null,
+    "stock": 10,
+    "featured": false,
+    "fitment": ["wave", "dream", "finn", "smash"],
+    "specs": [
+      { "label": { "my": "ဗို့", "en": "Voltage" }, "value": "12V" },
+      { "label": { "my": "အား", "en": "Capacity" }, "value": "5Ah" }
+    ],
+    "mark": "12V",
+    "icon": ""
+  },
+  {
+    "id": "battery-charger",
+    "slug": "battery-charger",
+    "category": "batteries",
+    "brand": "Local",
+    "name": { "my": "12V ဘက်ထရီအားသွင်းကိရိယာ", "en": "12V battery charger" },
+    "description": { "my": "ဆိုင်ကယ်ဘက်ထရီအတွက် 12V အားသွင်းကိရိယာပါ။ အိမ်မှာ ကြာကြာရပ်ထားတဲ့စက်ကို ပြန်နှိုးဖို့ သုံးပါတယ်။", "en": "A 12V charger for motorbike batteries. Useful when a bike has been parked for a long time." },
+    "price": 22000,
+    "compareAt": null,
+    "stock": 7,
+    "featured": false,
+    "fitment": ["universal"],
+    "specs": [
+      { "label": { "my": "ဗို့", "en": "Voltage" }, "value": "12V" },
+      { "label": { "my": "သုံးပုံ", "en": "Use" }, "value": "Trickle charge" }
+    ],
+    "mark": "12V",
+    "icon": ""
+  },
+  {
+    "id": "elig-wave-pad",
+    "slug": "elig-wave-pad",
+    "category": "brakes",
+    "brand": "Elig",
+    "name": { "my": "Elig Wave ဘရိတ်ပတ်", "en": "Elig brake pads for Wave" },
+    "description": { "my": "ဒစ်ဘရိတ်ပါတဲ့ Honda Wave အတွက် ဘရိတ်ပတ်ပါ။ ဒရမ်ဘရိတ်စက်ဆိုရင် ဘရိတ်ရှူးကို ယူပါ။", "en": "Disc brake pads for the Honda Wave. If the bike has a drum brake, order the brake shoe instead." },
+    "price": 7500,
+    "compareAt": null,
+    "stock": 18,
+    "featured": true,
+    "fitment": ["wave"],
+    "specs": [
+      { "label": { "my": "နေရာ", "en": "Position" }, "value": "Front disc" },
+      { "label": { "my": "မော်ဒယ်", "en": "Model" }, "value": "Wave disc" }
+    ],
+    "mark": "PAD",
+    "icon": ""
+  },
+  {
+    "id": "elig-click-pad",
+    "slug": "elig-click-pad",
+    "category": "brakes",
+    "brand": "Elig",
+    "name": { "my": "Elig Click ဘရိတ်ပတ်", "en": "Elig brake pads for Click" },
+    "description": { "my": "Honda Click ရှေ့ဒစ်အတွက် ဘရိတ်ပတ်ပါ။ နှစ်အလိုက် ပတ်ပုံစံကွဲနိုင်လို့ စက်နှစ်ကို မှတ်ချက်မှာ ရေးပါ။", "en": "Front disc pads for the Honda Click. The shape can vary by year, so add the model year." },
+    "price": 9000,
+    "compareAt": null,
+    "stock": 14,
+    "featured": false,
+    "fitment": ["click"],
+    "specs": [
+      { "label": { "my": "နေရာ", "en": "Position" }, "value": "Front disc" },
+      { "label": { "my": "မော်ဒယ်", "en": "Model" }, "value": "Click" }
+    ],
+    "mark": "PAD",
+    "icon": ""
+  },
+  {
+    "id": "nissin-exciter-pad",
+    "slug": "nissin-exciter-pad",
+    "category": "brakes",
+    "brand": "Nissin",
+    "name": { "my": "Nissin Exciter ဘရိတ်ပတ်", "en": "Nissin brake pads for Exciter" },
+    "description": { "my": "Yamaha Exciter ရှေ့ဒစ်အတွက် ဘရိတ်ပတ်ပါ။ ပတ်စားပြီး အသံမြည်ရင် ဒစ်ပြားကိုပါ စစ်သင့်ပါတယ်။", "en": "Front disc pads for the Yamaha Exciter. If the brake squeals after a new pad, the disc should be checked too." },
+    "price": 14500,
+    "compareAt": null,
+    "stock": 8,
+    "featured": false,
+    "fitment": ["exciter"],
+    "specs": [
+      { "label": { "my": "နေရာ", "en": "Position" }, "value": "Front disc" },
+      { "label": { "my": "မော်ဒယ်", "en": "Model" }, "value": "Exciter" }
+    ],
+    "mark": "PAD",
+    "icon": ""
+  },
+  {
+    "id": "wave-brake-shoe",
+    "slug": "wave-brake-shoe",
+    "category": "brakes",
+    "brand": "Local",
+    "name": { "my": "Wave ဘရိတ်ရှူး", "en": "Wave brake shoe" },
+    "description": { "my": "ဒရမ်ဘရိတ် Wave နဲ့ Dream အတွက် ဘရိတ်ရှူးပါ။ ရှေ့နဲ့ နောက် ခွဲမှာရအောင် မှတ်ချက်မှာ ရေးပါ။", "en": "Brake shoe for drum-brake Wave and Dream bikes. Say front or rear in the note." },
+    "price": 6000,
+    "compareAt": null,
+    "stock": 16,
+    "featured": false,
+    "fitment": ["wave", "dream"],
+    "specs": [
+      { "label": { "my": "အမျိုးအစား", "en": "Type" }, "value": "Drum shoe" },
+      { "label": { "my": "မော်ဒယ်", "en": "Model" }, "value": "Wave / Dream" }
+    ],
+    "mark": "SHOE",
+    "icon": ""
+  },
+  {
+    "id": "dot4-fluid",
+    "slug": "dot4-fluid",
+    "category": "brakes",
+    "brand": "Local",
+    "name": { "my": "DOT 4 ဘရိတ်ဆီ ၁၀၀ မီလီလီတာ", "en": "DOT 4 brake fluid 100ml" },
+    "description": { "my": "ဒစ်ဘရိတ်စက်တွေအတွက် DOT 4 ဘရိတ်ဆီပါ။ ဘရိတ်ဆီအဖုံးဖွင့်ထားရင် အစိုဓာတ်ဝင်နိုင်လို့ ဖွင့်ပြီး အမြန်ပြန်ပိတ်ပါ။", "en": "DOT 4 fluid for disc brakes. Close the cap quickly. Brake fluid absorbs moisture from the air." },
+    "price": 4500,
+    "compareAt": null,
+    "stock": 22,
+    "featured": false,
+    "fitment": ["wave", "click", "scoopy", "exciter", "fz"],
+    "specs": [
+      { "label": { "my": "အမျိုးအစား", "en": "Type" }, "value": "DOT 4" },
+      { "label": { "my": "ပမာဏ", "en": "Size" }, "value": "100 ml" }
+    ],
+    "mark": "DOT 4",
+    "icon": ""
+  },
+  {
+    "id": "wave-brake-cable",
+    "slug": "wave-brake-cable",
+    "category": "brakes",
+    "brand": "Local",
+    "name": { "my": "Wave ရှေ့ဘရိတ်ကြိုး", "en": "Wave front brake cable" },
+    "description": { "my": "ဒရမ်ဘရိတ် Wave ရှေ့ဘရိတ်ကြိုးပါ။ ကြိုးပြတ်တာ၊ ပြန်မလာတာဆိုရင် လဲပါ။ ဒစ်ဘရိတ်စက်မှာ မတပ်ပါနဲ့။", "en": "Front brake cable for a drum-brake Wave. Replace it if it sticks or snaps. Do not fit it on a disc-brake bike." },
+    "price": 5500,
+    "compareAt": null,
+    "stock": 11,
+    "featured": false,
+    "fitment": ["wave"],
+    "specs": [
+      { "label": { "my": "နေရာ", "en": "Position" }, "value": "Front" },
+      { "label": { "my": "မော်ဒယ်", "en": "Model" }, "value": "Wave drum" }
+    ],
+    "mark": "CABLE",
+    "icon": ""
+  },
+  {
+    "id": "led-h4",
+    "slug": "led-h4",
+    "category": "lights",
+    "brand": "Osram",
+    "name": { "my": "LED ရှေ့မီး H4", "en": "LED headlamp H4" },
+    "description": { "my": "H4 ပလပ်ပါတဲ့ ဆိုင်ကယ်တွေအတွက် LED ရှေ့မီးပါ။ အလင်းပိုစူးပေမယ့် အချို့စက်တွေမှာ ဖျူးလိုအပ်နိုင်ပါတယ်။", "en": "LED headlamp for bikes with an H4 plug. It is brighter. Some bikes need a small adapter." },
+    "price": 19000,
+    "compareAt": null,
+    "stock": 13,
+    "featured": true,
+    "fitment": ["wave", "dream", "exciter", "fz", "smash"],
+    "specs": [
+      { "label": { "my": "ပလပ်", "en": "Plug" }, "value": "H4" },
+      { "label": { "my": "အမျိုးအစား", "en": "Type" }, "value": "LED" }
+    ],
+    "mark": "H4",
+    "icon": ""
+  },
+  {
+    "id": "halogen-h4",
+    "slug": "halogen-h4",
+    "category": "lights",
+    "brand": "Osram",
+    "name": { "my": "ဟာလိုဂျင် ရှေ့မီး H4 35/35", "en": "Halogen headlamp H4 35/35" },
+    "description": { "my": "မူလပုံစံ H4 မီးသီး 35/35 ဝပ်ပါ။ LED မကြိုက်ရင် ဒါကို ပြန်တပ်နိုင်ပါတယ်။", "en": "A standard H4 35/35W bulb. Use it when you want to stay with a halogen lamp." },
+    "price": 6500,
+    "compareAt": null,
+    "stock": 20,
+    "featured": false,
+    "fitment": ["wave", "dream", "smash", "finn"],
+    "specs": [
+      { "label": { "my": "ပလပ်", "en": "Plug" }, "value": "H4" },
+      { "label": { "my": "ဝပ်", "en": "Watt" }, "value": "35/35W" }
+    ],
+    "mark": "35/35",
+    "icon": ""
+  },
+  {
+    "id": "wave-tail-led",
+    "slug": "wave-tail-led",
+    "category": "lights",
+    "brand": "Local",
+    "name": { "my": "Wave LED နောက်မီး", "en": "Wave LED tail lamp" },
+    "description": { "my": "Honda Wave အတွက် LED နောက်မီးပါ။ ဘရိတ်နင်းရင် ပိုလင်းအောင် ဆက်ထားပါတယ်။ ပလပ်ကိုက်မကိုက် စစ်ပါ။", "en": "LED tail lamp for the Honda Wave. It brightens when the brake is pressed. Check the plug." },
+    "price": 11000,
+    "compareAt": null,
+    "stock": 9,
+    "featured": false,
+    "fitment": ["wave"],
+    "specs": [
+      { "label": { "my": "နေရာ", "en": "Position" }, "value": "Tail" },
+      { "label": { "my": "အမျိုးအစား", "en": "Type" }, "value": "LED" }
+    ],
+    "mark": "TAIL",
+    "icon": ""
+  },
+  {
+    "id": "indicator-set",
+    "slug": "indicator-set",
+    "category": "lights",
+    "brand": "Local",
+    "name": { "my": "အချက်ပြမီး အစုံ ၄ လုံး", "en": "Indicator lamp set of 4" },
+    "description": { "my": "ရှေ့နောက် အချက်ပြမီး ၄ လုံးပါ။ Wave၊ Dream၊ Smash တွေမှာ တပ်လို့ရတဲ့ အသေးစားမီးပါ။", "en": "A set of four small indicators for Wave, Dream, and Smash bikes." },
+    "price": 8500,
+    "compareAt": null,
+    "stock": 12,
+    "featured": false,
+    "fitment": ["wave", "dream", "smash"],
+    "specs": [
+      { "label": { "my": "အရေအတွက်", "en": "Count" }, "value": "4" },
+      { "label": { "my": "အမျိုးအစား", "en": "Type" }, "value": "Indicator" }
+    ],
+    "mark": "x4",
+    "icon": ""
+  },
+  {
+    "id": "aux-led",
+    "slug": "aux-led",
+    "category": "lights",
+    "brand": "Local",
+    "name": { "my": "အပို LED မီးတန်း", "en": "Small LED aux lamp" },
+    "description": { "my": "ကိုယ်ထည်အောက်မှာ တပ်လို့ရတဲ့ အပိုမီးတန်းပါ။ ဝိုင်ယာဆက်ရပါတယ်။ ညလမ်းအတွက် အလင်းဖြည့်ဖို့ သုံးပါတယ်။", "en": "A small extra lamp bar mounted under the body. It needs wiring and is used to fill light on night roads." },
+    "price": 16000,
+    "compareAt": null,
+    "stock": 8,
+    "featured": false,
+    "fitment": ["universal"],
+    "specs": [
+      { "label": { "my": "အမျိုးအစား", "en": "Type" }, "value": "LED bar" },
+      { "label": { "my": "ဗို့", "en": "Voltage" }, "value": "12V" }
+    ],
+    "mark": "AUX",
+    "icon": ""
+  },
+  {
+    "id": "headlamp-socket",
+    "slug": "headlamp-socket",
+    "category": "lights",
+    "brand": "Local",
+    "name": { "my": "ရှေ့မီးပလပ် အစား", "en": "Headlamp socket" },
+    "description": { "my": "H4 မီးပလပ် အရည်ပျော် သို့မဟုတ် ချောင်နေရင် လဲဖို့ပါ။ မီးမှိတ်မှိတ်ဖြစ်ရင် ပလပ်ကို အရင်စစ်ပါ။", "en": "A replacement H4 socket for a melted or loose plug. Check the socket first if the lamp flickers." },
+    "price": 4000,
+    "compareAt": null,
+    "stock": 15,
+    "featured": false,
+    "fitment": ["universal"],
+    "specs": [
+      { "label": { "my": "ပလပ်", "en": "Plug" }, "value": "H4" }
+    ],
+    "mark": "H4",
+    "icon": ""
+  },
+  {
+    "id": "phone-mount",
+    "slug": "phone-mount",
+    "category": "accessories",
+    "brand": "Moto Shop",
+    "name": { "my": "ဖုန်းကွင်း အလူမီနီယံ", "en": "Aluminium phone mount" },
+    "description": { "my": "လက်ကိုင်ပေါ်တပ်တဲ့ ဖုန်းကွင်းပါ။ ဖုန်းအကျယ် ၆–၉ စင်တီမီတာလောက် ကိုက်ပါတယ်။ ကြမ်းတမ်းတဲ့လမ်းမှာ ခလုတ်ကို ပြန်စစ်ပါ။", "en": "Handlebar phone mount for phones about 6–9 cm wide. Recheck the clamp on rough roads." },
+    "price": 9500,
+    "compareAt": 12000,
+    "stock": 18,
+    "featured": true,
+    "fitment": ["universal"],
+    "specs": [
+      { "label": { "my": "ဖုန်းအကျယ်", "en": "Phone width" }, "value": "6–9 cm" },
+      { "label": { "my": "ပစ္စည်း", "en": "Material" }, "value": "Aluminium clamp" }
+    ],
+    "mark": "PHONE",
+    "icon": "mount"
+  },
+  {
+    "id": "disc-lock",
+    "slug": "disc-lock",
+    "category": "accessories",
+    "brand": "Moto Shop",
+    "name": { "my": "ဒစ်သော့ အသံပေး", "en": "Disc lock with reminder cable" },
+    "description": { "my": "ရှေ့ဒစ်မှာ ခတ်တဲ့ သော့ပါ။ သော့မချွတ်ဘဲ စက်မနင်းမိအောင် သတိပေးကြိုး တစ်ချောင်း ပါပါတယ်။", "en": "A lock for the front disc, with a reminder cable so you do not ride off with it still locked." },
+    "price": 14000,
+    "compareAt": null,
+    "stock": 11,
+    "featured": true,
+    "fitment": ["wave", "click", "scoopy", "exciter", "fz"],
+    "specs": [
+      { "label": { "my": "အမျိုးအစား", "en": "Type" }, "value": "Disc lock" },
+      { "label": { "my": "ပင်အချင်း", "en": "Pin" }, "value": "5 mm" }
+    ],
+    "mark": "LOCK",
+    "icon": "lock"
+  },
+  {
+    "id": "mesh-gloves",
+    "slug": "mesh-gloves",
+    "category": "accessories",
+    "brand": "Moto Shop",
+    "name": { "my": "စီးလက်အိတ် ပိုက်ကွန်", "en": "Mesh riding gloves" },
+    "description": { "my": "ရာသီဥတုပူတဲ့အချိန်အတွက် လေဝင်လက်အိတ်ပါ။ လက်ဖဝါးမှာ ကပ်ပြားပါပါတယ်။ အရွယ် M နဲ့ L ရှိပါတယ်။ မှတ်ချက်မှာ ရေးပါ။", "en": "Ventilated gloves for hot weather, with a palm patch. Sizes M and L. Write the size in the note." },
+    "price": 16500,
+    "compareAt": null,
+    "stock": 10,
+    "featured": false,
+    "fitment": ["universal"],
+    "specs": [
+      { "label": { "my": "အရွယ်", "en": "Size" }, "value": "M / L" },
+      { "label": { "my": "ပစ္စည်း", "en": "Material" }, "value": "Mesh" }
+    ],
+    "mark": "GLOVE",
+    "icon": "glove"
+  },
+  {
+    "id": "raincoat",
+    "slug": "raincoat",
+    "category": "accessories",
+    "brand": "Moto Shop",
+    "name": { "my": "မိုးကာ အစုံ", "en": "Raincoat set" },
+    "description": { "my": "အပေါ်အင်္ကျီနဲ့ ဘောင်းဘီပါတဲ့ မိုးကာအစုံပါ။ ဖုန်းထည့်အိတ်တစ်ခု ပါပါတယ်။ အရွယ်ကို မှတ်ချက်မှာ ရေးပါ။", "en": "Jacket and trouser raincoat with a small phone pocket. Write the size in the note." },
+    "price": 18000,
+    "compareAt": null,
+    "stock": 12,
+    "featured": false,
+    "fitment": ["universal"],
+    "specs": [
+      { "label": { "my": "အရွယ်", "en": "Size" }, "value": "L / XL" },
+      { "label": { "my": "ပါဝင်", "en": "Set" }, "value": "Jacket + trousers" }
+    ],
+    "mark": "RAIN",
+    "icon": "rain"
+  },
+  {
+    "id": "mirror-pair",
+    "slug": "mirror-pair",
+    "category": "accessories",
+    "brand": "Local",
+    "name": { "my": "မှန်တစ်စုံ ၁၀ မီလီမီတာ", "en": "Mirror pair, 10mm" },
+    "description": { "my": "လက်ကိုင်ချည် ၁၀ မီလီမီတာ မှန်တစ်စုံပါ။ Wave၊ Dream၊ Smash တွေမှာ အသုံးများပါတယ်။ ဘယ်ညာ ပါပါတယ်။", "en": "A pair of mirrors with a 10mm thread. Common on Wave, Dream, and Smash. Left and right are included." },
+    "price": 8500,
+    "compareAt": null,
+    "stock": 14,
+    "featured": false,
+    "fitment": ["wave", "dream", "smash", "finn"],
+    "specs": [
+      { "label": { "my": "ချည်", "en": "Thread" }, "value": "10 mm" },
+      { "label": { "my": "အရေအတွက်", "en": "Count" }, "value": "2" }
+    ],
+    "mark": "10mm",
+    "icon": "mirror"
+  },
+  {
+    "id": "bike-cover",
+    "slug": "bike-cover",
+    "category": "accessories",
+    "brand": "Moto Shop",
+    "name": { "my": "ဆိုင်ကယ်အဖုံး L", "en": "Bike cover, large" },
+    "description": { "my": "နေနဲ့ မိုးအတွက် ဆိုင်ကယ်အဖုံးပါ။ Wave ကနေ Exciter အရွယ်ထိ ဖုံးနိုင်တဲ့ L အရွယ်ပါ။ သော့ချိတ်ပါပါတယ်။", "en": "A cover for sun and rain, size L, from a Wave up to an Exciter. It has a lock hole." },
+    "price": 13000,
+    "compareAt": null,
+    "stock": 9,
+    "featured": false,
+    "fitment": ["universal"],
+    "specs": [
+      { "label": { "my": "အရွယ်", "en": "Size" }, "value": "L" },
+      { "label": { "my": "သုံးပုံ", "en": "Use" }, "value": "Sun and rain" }
+    ],
+    "mark": "COVER",
+    "icon": "cover"
+  },
+  {
+    "id": "usb-charger",
+    "slug": "usb-charger",
+    "category": "accessories",
+    "brand": "Local",
+    "name": { "my": "လက်ကိုင် USB အားသွင်း", "en": "Handlebar USB charger" },
+    "description": { "my": "12V စက်ကနေ ဖုန်းအားသွင်းတဲ့ USB ပေါက်ပါ။ ဝိုင်ယာကို ဘက်ထရီနား ဆက်ရပါတယ်။ မိုးရေမဝင်အောင် အဖုံးပါပါတယ်။", "en": "A USB port powered by the 12V bike, wired near the battery. It has a cover against rain." },
+    "price": 7500,
+    "compareAt": null,
+    "stock": 16,
+    "featured": false,
+    "fitment": ["universal"],
+    "specs": [
+      { "label": { "my": "အထွက်", "en": "Output" }, "value": "5V USB" },
+      { "label": { "my": "အဝင်", "en": "Input" }, "value": "12V" }
+    ],
+    "mark": "USB",
+    "icon": "usb"
+  },
+  {
+    "id": "seat-cover",
+    "slug": "seat-cover",
+    "category": "accessories",
+    "brand": "Moto Shop",
+    "name": { "my": "ထိုင်ခုံအဖုံး", "en": "Breathable seat cover" },
+    "description": { "my": "ပူတဲ့ထိုင်ခုံပေါ်ကနေ လေဝင်အောင် တပ်တဲ့ အဖုံးပါ။ ကြိုးနဲ့စည်းရပါတယ်။ Wave နဲ့ Click မှာ ကိုက်ပါတယ်။", "en": "A cover that lets air through a hot seat. It ties on with cords and fits Wave and Click seats." },
+    "price": 6000,
+    "compareAt": null,
+    "stock": 13,
+    "featured": false,
+    "fitment": ["wave", "click", "scoopy"],
+    "specs": [
+      { "label": { "my": "သုံးပုံ", "en": "Use" }, "value": "Seat cover" },
+      { "label": { "my": "တပ်ပုံ", "en": "Fit" }, "value": "Tie-on" }
+    ],
+    "mark": "SEAT",
+    "icon": "seat"
+  }
+]
