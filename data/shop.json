@@ -1,0 +1,66 @@
+{
+  "name": {
+    "my": "ဆိုင်ကယ်ပစ္စည်းဆိုင်",
+    "en": "Moto Shop"
+  },
+  "tagline": {
+    "my": "နေ့စဉ်စီးတဲ့ဆိုင်ကယ်အတွက် ပစ္စည်းဆိုင်",
+    "en": "Parts for everyday motorbikes"
+  },
+  "about": {
+    "my": "ဆိုင်ကယ်ပစ္စည်းဆိုင်က ရန်ကုန်က ဆိုင်ကယ်အပိုပစ္စည်းဆိုင်အတွက် နမူနာဝက်ဘ်ဆိုက်ပါ။ ဦးထုပ်၊ အင်ဂျင်ဆီ၊ တာယာ၊ ချိန်း၊ ဘက်ထရီ၊ ဘရိတ်၊ မီးလုံးနဲ့ အပိုပစ္စည်းတွေကို ဖုန်းကနေ ကြည့်ပြီး မှာနိုင်ပါတယ်။\n\nအကောင့်ဖွင့်စရာမလိုပါ။ ကုန်ရောက်မှ ငွေချေနိုင်ပါတယ်။ KBZ Pay နဲ့ Wave Pay နေရာကတော့ ပိုင်ရှင် နောက်မှချိတ်ဖို့ ထားထားတဲ့ ညွှန်ကြားချက်ပါ။ ဒီဆိုက်က ငွေမကောက်ပါ။",
+    "en": "Moto Shop is a sample website for a Yangon motorbike parts counter. Browse helmets, oil, tires, chains, batteries, brakes, lights, and accessories on your phone, then place a guest order.\n\nNo account is required. Cash on delivery works today. KBZ Pay and Wave Pay are instruction placeholders the owner can connect later. This site does not collect money."
+  },
+  "phone": "09 421 000 000",
+  "phoneTel": "+959421000000",
+  "address": {
+    "my": "အမှတ် ၁၂၊ ကမာရွတ်လမ်း၊ ကမာရွတ်မြို့နယ်၊ ရန်ကုန်",
+    "en": "No. 12, Kamayut Road, Kamayut, Yangon"
+  },
+  "hours": {
+    "my": "မနက် ၉ နာရီ – ညနေ ၆ နာရီ (တနင်္လာ–စနေ)",
+    "en": "9:00–18:00 (Monday–Saturday)"
+  },
+  "cityNote": {
+    "my": "ရန်ကုန်မြို့တွင်း ၁ ရက်ကနေ ၂ ရက်",
+    "en": "1–2 days inside Yangon"
+  },
+  "deliveryFee": 3000,
+  "freeDeliveryOver": 150000,
+  "adminPasscode": "shop-1234",
+  "payments": {
+    "cod": {
+      "title": { "my": "ကုန်ရောက်မှ ငွေချေ", "en": "Cash on delivery" },
+      "detail": {
+        "my": "ပစ္စည်းရောက်မှ ငွေသားပေးပါ။ ကြိုတင်လွှဲစရာမလိုပါ။",
+        "en": "Pay the rider in cash when the parts arrive. No transfer beforehand."
+      }
+    },
+    "kbzpay": {
+      "title": { "my": "KBZ Pay", "en": "KBZ Pay" },
+      "detail": {
+        "my": "နမူနာညွှန်ကြားချက်ပါ။ ဒီဆိုက်က KBZ Pay ကို မချိတ်ရသေးပါ။",
+        "en": "Placeholder instructions. This site is not connected to KBZ Pay."
+      },
+      "accountName": "Moto Shop",
+      "accountPhone": "09 421 000 000",
+      "steps": {
+        "my": "၁. KBZ Pay အက်ပ်ကို ဖွင့်ပါ။\n၂. အောက်က နံပါတ်သို့ ငွေလွှဲပါ။\n၃. မှတ်ချက်မှာ အော်ဒါနံပါတ် ထည့်ပါ။\n၄. ဒီနမူနာဆိုက်မှာ ငွေမထွက်ပါ။ ပိုင်ရှင်က KBZ Pay ချိတ်ပြီးမှ ဒီအဆင့်တွေကို တကယ်သုံးပါ။",
+        "en": "1. Open the KBZ Pay app.\n2. Transfer to the number below.\n3. Put the order number in the note.\n4. This sample site does not move any money. Use these steps only after a real KBZ Pay account is connected."
+      }
+    },
+    "wavepay": {
+      "title": { "my": "Wave Pay", "en": "Wave Pay" },
+      "detail": {
+        "my": "နမူနာညွှန်ကြားချက်ပါ။ ဒီဆိုက်က Wave Pay ကို မချိတ်ရသေးပါ။",
+        "en": "Placeholder instructions. This site is not connected to Wave Pay."
+      },
+      "accountName": "Moto Shop",
+      "accountPhone": "09 421 000 000",
+      "steps": {
+        "my": "၁. Wave Pay အက်ပ်ကို ဖွင့်ပါ။\n၂. အောက်က နံပါတ်သို့ ငွေလွှဲပါ။\n၃. မှတ်ချက်မှာ အော်ဒါနံပါတ် ထည့်ပါ။\n၄. ဒီနမူနာဆိုက်မှာ ငွေမထွက်ပါ။ ပိုင်ရှင်က Wave Pay ချိတ်ပြီးမှ ဒီအဆင့်တွေကို တကယ်သုံးပါ။",
+        "en": "1. Open the Wave Pay app.\n2. Transfer to the number below.\n3. Put the order number in the note.\n4. This sample site does not move any money. Use these steps only after a real Wave Pay account is connected."
+      }
+    }
+  }
+}
